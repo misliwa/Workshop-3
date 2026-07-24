@@ -30,6 +30,5 @@ public class UserShow extends HttpServlet {
             System.out.println("Nieporawny numer id");
             response.sendRedirect("/user/list");
         }
-
     }
 }
