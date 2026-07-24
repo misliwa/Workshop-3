@@ -26,7 +26,7 @@
           </div>
           <div class="card-body">
             <form action="/user/delete" method="post">
-              <input type="hidden"value="${user.id}" name="id">
+              <input type="hidden" value="${user.id}" name="id">
 
               <div class="form-group">
                 <label for="name">Czy na pewno chcesz usunąć użytkownika "${user.userName}" o id: ${user.id}?</label>
