@@ -35,16 +35,17 @@
                 </tr>
                 </thead>
                 <tbody>
-                <tr>
-                  <td>Tiger Nixon</td>
-                  <td>System Architect</td>
-                  <td>Edinburgh</td>
-                </tr>
-                <tr>
-                  <td>Garrett Winters</td>
-                  <td>Accountant</td>
-                  <td>Tokyo</td>
-                </tr>
+                <c:forEach items="${users}" var="user">
+                  <tr>
+                    <td>${user.userName}</td>
+                    <td>${user.email}</td>
+                    <td>
+                      <a>Usuń</a>
+                      <a>Edytuj</a>
+                      <a>Pokaż</a>
+                    </td>
+                  </tr>
+                </c:forEach>
                 </tbody>
               </table>
             </div>

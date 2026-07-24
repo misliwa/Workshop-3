@@ -103,7 +103,7 @@ public class UserDao {
         }
     }
 
-    public User[] findAll(){
+    public List<User> findAll(){
         try (Connection conn = DbUtil.getConnection();
              PreparedStatement statement =
                      conn.prepareStatement(SELECT_ALL_USERS_QUERY)) {
@@ -115,10 +115,10 @@ public class UserDao {
                 User user = getUserFromResultSet(resultSet);
                 userList.add(user);
             }
-            return userList.toArray(User[]::new);
+            return userList;
         } catch (SQLException e) {
             e.printStackTrace();
-            return new User[0];
+            return new ArrayList<>();
         }
     }
 
