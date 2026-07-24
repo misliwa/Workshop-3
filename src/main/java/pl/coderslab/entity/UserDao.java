@@ -1,7 +1,8 @@
 package pl.coderslab.entity;
 
 import org.mindrot.jbcrypt.BCrypt;
-import pl.coderslab.DbUtil;
+import pl.coderslab.utils.DbUtil;
+
 
 import java.sql.*;
 import java.util.ArrayList;
