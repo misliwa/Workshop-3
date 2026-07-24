@@ -40,9 +40,9 @@
                     <td>${user.userName}</td>
                     <td>${user.email}</td>
                     <td>
-                      <a href="/user/delete?id=${user.id}">Usuń</a>
-                      <a href="/user/edit?id=${user.id}">Edytuj</a>
-                      <a href="/user/show?id=${user.id}">Pokaż</a>
+                      <a href="/user/delete?id=${user.id}" class="d-none d-sm-inline-block btn btn-sm btn-primary shadow-sm">Usuń</a>
+                      <a href="/user/edit?id=${user.id}" class="d-none d-sm-inline-block btn btn-sm btn-primary shadow-sm">Edytuj</a>
+                      <a href="/user/show?id=${user.id}" class="d-none d-sm-inline-block btn btn-sm btn-primary shadow-sm">Pokaż</a>
                     </td>
                   </tr>
                 </c:forEach>

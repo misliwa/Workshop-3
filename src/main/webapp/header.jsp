@@ -54,7 +54,7 @@
     <!-- Nav Item - Dashboard -->
     <li class="nav-item">
       <a class="nav-link" href="/user/list">
-        <i class="fas fa-fw fa-tachometer-alt"></i>
+        <i class="fas fa-fw fa-list"></i>
         <span>Lista użytkowników</span></a>
     </li>
 

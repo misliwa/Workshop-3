@@ -44,6 +44,5 @@ public class UserEdit extends HttpServlet {
         userDao.update(editedUser);
 
         response.sendRedirect("/user/list");
-
     }
 }
