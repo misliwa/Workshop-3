@@ -55,7 +55,7 @@
     <li class="nav-item">
       <a class="nav-link" href="/user/list">
         <i class="fas fa-fw fa-tachometer-alt"></i>
-        <span>Dashboard</span></a>
+        <span>Lista użytkowników</span></a>
     </li>
 
     <!-- Divider -->

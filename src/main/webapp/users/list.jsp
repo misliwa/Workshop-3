@@ -42,7 +42,7 @@
                     <td>
                       <a>Usuń</a>
                       <a>Edytuj</a>
-                      <a>Pokaż</a>
+                      <a href="/user/show?id=${user.id}">Pokaż</a>
                     </td>
                   </tr>
                 </c:forEach>
